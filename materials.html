@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="d-flex justify-content-between mb-4">
+    <h1>Материалы</h1>
+    <a href="/add_material" class="btn btn-success">Добавить</a>
+</div>
+
+<table class="table table-bordered table-striped">
+    <tr>
+        <th>Название</th>
+        <th>Категория</th>
+        <th>Количество</th>
+        <th>Действия</th>
+    </tr>
+
+    {% for material in materials %}
+    <tr>
+        <td>{{ material.name }}</td>
+        <td>{{ material.category }}</td>
+        <td>{{ material.quantity }} {{ material.unit }}</td>
+        <td>
+            <form action="/issue/{{ material.id }}" method="POST" class="d-flex mb-2">
+                <input type="number" step="0.1" name="quantity" class="form-control me-2" placeholder="Выдать">
+                <button class="btn btn-warning">Выдать</button>
+            </form>
+
+            <form action="/supply/{{ material.id }}" method="POST" class="d-flex">
+                <input type="number" step="0.1" name="quantity" class="form-control me-2" placeholder="Поставка">
+                <button class="btn btn-primary">Добавить</button>
+            </form>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

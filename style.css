@@ -1,0 +1,240 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root{
+    --bg:#0f172a;
+    --card:#ffffff;
+    --primary:#6366f1;
+    --secondary:#8b5cf6;
+    --text:#1e293b;
+    --muted:#64748b;
+    --border:#e2e8f0;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: linear-gradient(135deg,#eef2ff,#f8fafc);
+    min-height:100vh;
+    font-family:'Inter',sans-serif;
+    color:var(--text);
+}
+
+.navbar{
+    background: rgba(15,23,42,0.92)!important;
+    backdrop-filter: blur(10px);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+    padding:16px 0;
+    box-shadow:0 8px 24px rgba(0,0,0,0.08);
+}
+
+.navbar-brand{
+    font-weight:700;
+    font-size:1.3rem;
+    letter-spacing:0.5px;
+}
+
+.container{
+    max-width:1200px;
+}
+
+.page-title{
+    font-size:2.2rem;
+    font-weight:700;
+    margin-bottom:24px;
+}
+
+.card{
+    background:rgba(255,255,255,0.95);
+    border:none;
+    border-radius:24px;
+    padding:8px;
+    transition:all .3s ease;
+    box-shadow:0 10px 30px rgba(15,23,42,0.08);
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(99,102,241,0.15);
+}
+
+.card-body{
+    padding:24px;
+}
+
+.card h4{
+    font-weight:700;
+    margin-bottom:16px;
+    color:var(--text);
+}
+
+.card p{
+    color:var(--muted);
+    margin-bottom:10px;
+    font-size:0.96rem;
+}
+
+.btn{
+    border-radius:14px;
+    padding:10px 18px;
+    font-weight:600;
+    transition:all .25s ease;
+}
+
+.btn-primary{
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    border:none;
+}
+
+.btn-primary:hover{
+    transform:translateY(-2px);
+    opacity:0.95;
+}
+
+.btn-outline-light{
+    border:1px solid rgba(255,255,255,0.25);
+}
+
+.btn-outline-light:hover{
+    background:#fff;
+    color:#0f172a;
+}
+
+.btn-danger{
+    background:linear-gradient(135deg,#ef4444,#dc2626);
+    border:none;
+}
+
+.alert{
+    border:none;
+    border-radius:16px;
+    padding:14px 18px;
+}
+
+.alert-danger{
+    background:rgba(239,68,68,0.12);
+    color:#dc2626;
+    font-weight:600;
+}
+
+.alert-info{
+    background:rgba(99,102,241,0.12);
+    color:#4338ca;
+}
+
+.form-control,
+.form-select{
+    border-radius:14px;
+    border:1px solid var(--border);
+    padding:12px 14px;
+    box-shadow:none!important;
+}
+
+.form-control:focus,
+.form-select:focus{
+    border-color:var(--primary);
+}
+
+.table{
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+}
+
+.table thead{
+    background:#f8fafc;
+}
+
+.table th{
+    font-weight:600;
+    color:var(--text);
+}
+
+.login-card{
+    max-width:430px;
+    margin:80px auto;
+}
+
+.glass{
+    background:rgba(255,255,255,0.85);
+    backdrop-filter:blur(12px);
+}
+
+.stats-box{
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    border-radius:22px;
+    padding:24px;
+    color:#fff;
+    margin-bottom:28px;
+    box-shadow:0 15px 40px rgba(99,102,241,0.25);
+}
+
+.stats-box h2{
+    font-weight:700;
+}
+
+.badge-modern{
+    background:#eef2ff;
+    color:#4f46e5;
+    padding:8px 12px;
+    border-radius:999px;
+    font-size:0.85rem;
+    font-weight:600;
+}
+
+@media (max-width:768px){
+    .page-title{
+        font-size:1.7rem;
+    }
+
+    .navbar .btn{
+        margin-top:8px;
+    }
+}
+
+
+.report-card,
+.form-card{
+    background:rgba(255,255,255,0.96);
+    border-radius:24px;
+    padding:28px;
+    box-shadow:0 12px 30px rgba(15,23,42,0.08);
+    margin-bottom:24px;
+}
+
+.section-title{
+    font-size:2rem;
+    font-weight:700;
+    margin-bottom:24px;
+}
+
+textarea.form-control{
+    min-height:120px;
+    resize:none;
+}
+
+.table-modern{
+    overflow:hidden;
+    border-radius:20px;
+    background:#fff;
+    box-shadow:0 10px 25px rgba(15,23,42,0.06);
+}
+
+.table-modern table{
+    margin:0;
+}
+
+.table-modern th{
+    background:#f8fafc;
+    padding:16px!important;
+}
+
+.table-modern td{
+    padding:16px!important;
+    vertical-align:middle;
+}

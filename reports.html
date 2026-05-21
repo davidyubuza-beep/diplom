@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1 class="section-title">Отчеты</h1>
+
+<div class="table-modern">
+    <table class="table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Материал</th>
+                <th>Действие</th>
+                <th>Дата</th>
+                <th>Удаление</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% if reports %}
+                {% for report in reports %}
+                <tr>
+                    <td>{{ report.id }}</td>
+                    <td>{{ report.title }}</td>
+                    <td>{{ report.action }}</td>
+                    <td>{{ report.created_at }}</td>
+                    <td>
+                        <form action="/delete_report/{{ report.id }}" method="POST">
+                            <button type="submit"
+                                    class="btn btn-danger"
+                                    onclick="return confirm('Удалить отчет?')">
+                                Удалить
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+                {% endfor %}
+            {% else %}
+                <tr>
+                    <td colspan="5" class="text-center">
+                        Отчеты пока отсутствуют
+                    </td>
+                </tr>
+            {% endif %}
+        </tbody>
+    </table>
+</div>
+
+{% endblock %}
